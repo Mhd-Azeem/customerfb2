@@ -8,3 +8,5 @@ document.querySelector('#draft').addEventListener('submit',event=>{
  window.location.href='mailto:nithinforeignemployement@gmail.com?subject='+encodeURIComponent('Candidate enquiry')+'&body='+encodeURIComponent(contents);
  document.querySelector('#status').textContent='If your email app did not open, use the email address shown above.';
 });
+
+document.querySelector("#draft fieldset").disabled=false;

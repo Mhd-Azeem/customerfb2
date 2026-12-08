@@ -24,3 +24,5 @@ nav{flex-wrap:wrap}nav a{padding:8px 0}main{scroll-margin-top:20px}section[id]{s
 @media(max-width:720px){header{flex-wrap:wrap}nav{width:100%;gap:20px}nav a:not(.btn){display:block}.hero{grid-template-columns:1fr}.hero-art{display:none}h1{overflow-wrap:break-word}footer{gap:12px}.brand{line-height:1.2}}@media(max-width:360px){nav{gap:12px}.btn,button{padding:12px 15px}}
 
 .hero-art{border-radius:24px;background:white;box-shadow:none;overflow:hidden}.hero-art img{display:block;width:100%;height:auto}.brand-logo{border-radius:0}@media(max-width:720px){.hero-art{display:block;width:min(220px,100%);margin:8px auto 0}}
+
+fieldset{border:0;padding:0;margin:0;min-width:0}
