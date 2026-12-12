@@ -1,12 +1,328 @@
+const translations = {
+  en: {
+    skip: "Skip to content",
+    brandSmall: "Foreign Employment",
+    navSectors: "Work sectors",
+    navVerify: "Verify licence",
+    navEnquire: "Enquire",
+    heroEyebrow: "Overseas employment · Borella, Colombo",
+    heroTitle: "Housemaid<br><em>Vacancies</em>",
+    heroIntro: "Work opportunities for qualified housemaids abroad. Enquire about current openings, eligibility and approved job details.",
+    benefit1: "Legal Process",
+    benefit2: "Safe & Reliable Recruitment Checks",
+    benefit3: "Guidance & Support",
+    benefit4: "Application Assistance",
+    whatsapp: "Contact via WhatsApp",
+    verifyCredentials: "Verify agency credentials",
+    vacancyNote: "Contact us via WhatsApp or prepare an email enquiry below. Vacancy availability and employment terms must be confirmed with the agency.",
+    verifyEyebrow: "Agency credentials",
+    verifyTitle: "Verify our licence",
+    verifyText: "Search for <strong>Nithin Foreign Employment</strong> or <strong>3409</strong> in the official SLBFE directory. Check the live entry for the current licence status.",
+    slbfeBtn: "Open SLBFE directory",
+    licenceLabel: "Recruitment licence",
+    contactLabel: "Contact numbers",
+    officeLabel: "Agency office",
+    sectorsEyebrow: "Career interests",
+    sectorsTitle: "What kind of work suits you?",
+    hospTitle: "Hospitality",
+    hospDesc: "Guest services, housekeeping and kitchen support in hotels and restaurants.",
+    householdTitle: "Household services",
+    householdDesc: "Cleaning, cooking and everyday household support in private homes.",
+    skilledTitle: "Skilled trades",
+    skilledDesc: "Hands-on roles in construction, equipment maintenance and repair.",
+    prepareEnquiry: "Prepare an enquiry →",
+    guideEyebrow: "Candidate guide",
+    guideTitle: "Before you apply",
+    q1: "Are these current vacancies?",
+    a1: "These sectors help you describe your interests. Ask for the current vacancy details and employer name when you enquire.",
+    q2: "What should I include in my enquiry?",
+    a2: "Mention your preferred role, relevant work experience and any destination you have in mind. Leave out passport numbers and identity documents.",
+    q3: "What should I ask about a role?",
+    a3: "Ask for the job duties, working hours, accommodation arrangements and written contract terms so you can review the offer.",
+    enquiryEyebrow: "Candidate enquiry",
+    enquiryTitle: "Prepare your enquiry",
+    enquiryIntro: "Open an email draft, review your enquiry and send it when you are ready.",
+    noscript: "To enquire, use the email link above. The draft builder requires JavaScript.",
+    yourName: "Your name",
+    preferredSector: "Preferred sector",
+    optOther: "Other",
+    experienceLabel: "Experience or questions",
+    placeholder: "Which role interests you?",
+    formNote: "This form prepares an email on your device. Nothing is submitted by this website. Review the draft before sending. <a href=\"/privacy.html\">Privacy policy</a>.",
+    openDraft: "Open email draft",
+    statusFallback: "If your email app did not open, use the email address shown above.",
+    privacyTitle: "Privacy and candidate safety",
+    priv1q: "How we receive enquiries",
+    priv1a: "This page has no form server or analytics. The enquiry form opens a draft in your email app. When you send it, the agency receives the information you choose to share to respond to you. Contact the office email for questions about your information.",
+    priv2q: "How to protect your details",
+    priv2a: "Keep passport and national ID numbers and payment details out of initial enquiries and public comments. Confirm any document request directly with the office.",
+    priv3q: "How to verify a vacancy",
+    priv3a: "Ask for the SLBFE approval details and check them through the <a href=\"https://applications.slbfe.lk/feb/feo/jsearchnew.asp\">official vacancy portal</a>. Confirm payment requests with the office and ask for a receipt.",
+    footerPrivacy: "Privacy policy",
+    footerSafety: "Candidate safety",
+    privEyebrow: "Your information",
+    privH1: "Website privacy policy",
+    privUpdated: "Updated 9 December 2026. This notice covers the Nithin Foreign Employment website and its email draft feature.",
+    privBrowsingH: "Browsing this website",
+    privBrowsingP: "The website does not use analytics, advertising trackers or cookies in its own code. It stores only your chosen language (English, Tamil or Sinhala) in your browser so the site remembers it. It does not embed external fonts, maps or social widgets.",
+    privPreparingH: "Preparing an enquiry",
+    privPreparingP1: "The optional form uses your name, preferred sector and message to prepare a draft in your chosen email app. The website does not submit or store these fields on a form server. Opening a draft does not send an email; you choose whether to send it.",
+    privPreparingP2: "If you send an email, your email address and any information you include are delivered through your email provider to the agency mailbox. Your email provider handles that information under its own terms and privacy notice.",
+    privHostingH: "Hosting and external services",
+    privHostingP: "GitHub Pages hosts this website. GitHub may process technical request information, such as an IP address, to deliver and secure its services. See <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub’s privacy statement</a>. Links to the SLBFE directory and vacancy portal take you to separate websites with their own practices.",
+    privProtectH: "Protecting your information",
+    privProtectP: "Do not include passport numbers, national ID numbers, bank details or identity-document copies in an initial enquiry. Confirm document requests directly with the agency.",
+    privQuestionsH: "Questions about emailed information",
+    privQuestionsP: "For information about how the agency keeps or shares emailed enquiries, or to request access, correction or deletion, contact <a href=\"mailto:nithinforeignemployement@gmail.com\">nithinforeignemployement@gmail.com</a>. This website notice does not describe later recruitment or employment application processing.",
+    nfEyebrow: "Error 404",
+    nfH1: "A different direction.",
+    nfP: "We could not find this page. The link may be outdated or the address may have been mistyped.",
+    nfHome: "Back to homepage →",
+    nfContact: "Contact the agency",
+    titleIndex: "Housemaid Vacancies | Nithin Foreign Employment",
+    descIndex: "Enquire about overseas housemaid vacancies, eligibility and recruitment guidance with Nithin Foreign Employment.",
+    titlePrivacy: "Website privacy policy | Nithin Foreign Employment",
+    descPrivacy: "How this website handles browsing and email enquiry drafts.",
+    title404: "Page not found | Nithin Foreign Employment",
+    desc404: "Return to Nithin Foreign Employment."
+  },
+  ta: {
+    skip: "உள்ளடக்கத்திற்குச் செல்க",
+    brandSmall: "வெளிநாட்டு வேலைவாய்ப்பு",
+    navSectors: "வேலைத் துறைகள்",
+    navVerify: "உரிமத்தைச் சரிபார்க்கவும்",
+    navEnquire: "விசாரிக்கவும்",
+    heroEyebrow: "வெளிநாட்டு வேலைவாய்ப்பு · பொரளை, கொழும்பு",
+    heroTitle: "வீட்டுப் பணிப்பெண்<br><em>வேலைவாய்ப்புகள்</em>",
+    heroIntro: "தகுதியுள்ள வீட்டுப் பணிப்பெண்களுக்கு வெளிநாட்டில் வேலை வாய்ப்புகள். தற்போதைய காலிப்பணியிடங்கள், தகுதி மற்றும் அங்கீகரிக்கப்பட்ட வேலை விவரங்கள் பற்றி விசாரிக்கவும்.",
+    benefit1: "சட்டபூர்வமான செயல்முறை",
+    benefit2: "பாதுகாப்பான மற்றும் நம்பகமான ஆட்சேர்ப்பு சோதனைகள்",
+    benefit3: "வழிகாட்டுதல் மற்றும் ஆதரவு",
+    benefit4: "விண்ணப்ப உதவி",
+    whatsapp: "WhatsApp மூலம் தொடர்பு கொள்ளவும்",
+    verifyCredentials: "நிறுவன அங்கீகாரத்தைச் சரிபார்க்கவும்",
+    vacancyNote: "WhatsApp மூலம் எங்களைத் தொடர்பு கொள்ளவும் அல்லது கீழே மின்னஞ்சல் விசாரணையைத் தயாரிக்கவும். காலிப்பணியிடங்கள் கிடைப்பதும் வேலை நிபந்தனைகளும் நிறுவனத்திடம் உறுதிப்படுத்தப்பட வேண்டும்.",
+    verifyEyebrow: "நிறுவன அங்கீகாரம்",
+    verifyTitle: "எங்கள் உரிமத்தைச் சரிபார்க்கவும்",
+    verifyText: "அதிகாரப்பூர்வ SLBFE பட்டியலில் <strong>Nithin Foreign Employment</strong> அல்லது <strong>3409</strong> எனத் தேடவும். தற்போதைய உரிம நிலைக்கு நேரடிப் பதிவைச் சரிபார்க்கவும்.",
+    slbfeBtn: "SLBFE பட்டியலைத் திறக்கவும்",
+    licenceLabel: "ஆட்சேர்ப்பு உரிமம்",
+    contactLabel: "தொடர்பு எண்கள்",
+    officeLabel: "நிறுவன அலுவலகம்",
+    sectorsEyebrow: "தொழில் ஆர்வங்கள்",
+    sectorsTitle: "எந்த வகையான வேலை உங்களுக்குப் பொருந்தும்?",
+    hospTitle: "விருந்தோம்பல்",
+    hospDesc: "ஹோட்டல்கள் மற்றும் உணவகங்களில் விருந்தினர் சேவைகள், வீட்டுப் பராமரிப்பு மற்றும் சமையலறை உதவி.",
+    householdTitle: "வீட்டுச் சேவைகள்",
+    householdDesc: "தனியார் வீடுகளில் சுத்தம் செய்தல், சமையல் மற்றும் அன்றாட வீட்டு உதவி.",
+    skilledTitle: "திறமையான தொழில்கள்",
+    skilledDesc: "கட்டுமானம், உபகரணப் பராமரிப்பு மற்றும் பழுதுபார்ப்பில் நேரடிப் பணிகள்.",
+    prepareEnquiry: "விசாரணையைத் தயாரிக்கவும் →",
+    guideEyebrow: "விண்ணப்பதாரர் வழிகாட்டி",
+    guideTitle: "விண்ணப்பிக்கும் முன்",
+    q1: "இவை தற்போதைய காலிப்பணியிடங்களா?",
+    a1: "இந்தத் துறைகள் உங்கள் ஆர்வங்களை விவரிக்க உதவுகின்றன. விசாரிக்கும்போது தற்போதைய காலிப்பணியிட விவரங்களையும் முதலாளியின் பெயரையும் கேட்கவும்.",
+    q2: "என் விசாரணையில் என்ன சேர்க்க வேண்டும்?",
+    a2: "நீங்கள் விரும்பும் பணி, தொடர்புடைய வேலை அனுபவம் மற்றும் நீங்கள் நினைக்கும் இடம் ஆகியவற்றைக் குறிப்பிடவும். கடவுச்சீட்டு எண்கள் மற்றும் அடையாள ஆவணங்களை விட்டுவிடவும்.",
+    q3: "ஒரு பணி பற்றி நான் என்ன கேட்க வேண்டும்?",
+    a3: "வேலைக் கடமைகள், வேலை நேரம், தங்குமிட ஏற்பாடுகள் மற்றும் எழுத்துப்பூர்வ ஒப்பந்த நிபந்தனைகள் பற்றிக் கேட்கவும், அப்போதுதான் சலுகையை மதிப்பாய்வு செய்ய முடியும்.",
+    enquiryEyebrow: "விண்ணப்பதாரர் விசாரணை",
+    enquiryTitle: "உங்கள் விசாரணையைத் தயாரிக்கவும்",
+    enquiryIntro: "மின்னஞ்சல் வரைவைத் திறந்து, உங்கள் விசாரணையை மதிப்பாய்வு செய்து, நீங்கள் தயாரானதும் அனுப்பவும்.",
+    noscript: "விசாரிக்க, மேலே உள்ள மின்னஞ்சல் இணைப்பைப் பயன்படுத்தவும். வரைவு உருவாக்கிக்கு JavaScript தேவை.",
+    yourName: "உங்கள் பெயர்",
+    preferredSector: "விருப்பமான துறை",
+    optOther: "மற்றவை",
+    experienceLabel: "அனுபவம் அல்லது கேள்விகள்",
+    placeholder: "எந்தப் பணி உங்களுக்கு ஆர்வமாக உள்ளது?",
+    formNote: "இந்தப் படிவம் உங்கள் சாதனத்தில் மின்னஞ்சலைத் தயாரிக்கிறது. இந்த இணையதளத்தால் எதுவும் சமர்ப்பிக்கப்படவில்லை. அனுப்பும் முன் வரைவை மதிப்பாய்வு செய்யவும். <a href=\"/privacy.html\">தனியுரிமைக் கொள்கை</a>.",
+    openDraft: "மின்னஞ்சல் வரைவைத் திறக்கவும்",
+    statusFallback: "உங்கள் மின்னஞ்சல் செயலி திறக்கவில்லை என்றால், மேலே காட்டப்பட்ட மின்னஞ்சல் முகவரியைப் பயன்படுத்தவும்.",
+    privacyTitle: "தனியுரிமை மற்றும் விண்ணப்பதாரர் பாதுகாப்பு",
+    priv1q: "விசாரணைகளை நாங்கள் எவ்வாறு பெறுகிறோம்",
+    priv1a: "இந்தப் பக்கத்தில் படிவ சேவையகமோ பகுப்பாய்வோ இல்லை. விசாரணைப் படிவம் உங்கள் மின்னஞ்சல் செயலியில் வரைவைத் திறக்கிறது. நீங்கள் அதை அனுப்பும்போது, உங்களுக்குப் பதிலளிக்க நீங்கள் பகிரத் தேர்வு செய்யும் தகவலை நிறுவனம் பெறுகிறது. உங்கள் தகவல் பற்றிய கேள்விகளுக்கு அலுவலக மின்னஞ்சலைத் தொடர்பு கொள்ளவும்.",
+    priv2q: "உங்கள் விவரங்களை எவ்வாறு பாதுகாப்பது",
+    priv2a: "கடவுச்சீட்டு மற்றும் தேசிய அடையாள எண்கள் மற்றும் கட்டண விவரங்களை ஆரம்ப விசாரணைகளிலும் பொது கருத்துகளிலும் சேர்க்காதீர்கள். எந்த ஆவணக் கோரிக்கையையும் அலுவலகத்திடம் நேரடியாக உறுதிப்படுத்தவும்.",
+    priv3q: "காலிப்பணியிடத்தை எவ்வாறு சரிபார்ப்பது",
+    priv3a: "SLBFE அங்கீகார விவரங்களைக் கேட்டு, <a href=\"https://applications.slbfe.lk/feb/feo/jsearchnew.asp\">அதிகாரப்பூர்வ காலிப்பணியிட இணையதளம்</a> மூலம் அவற்றைச் சரிபார்க்கவும். கட்டணக் கோரிக்கைகளை அலுவலகத்திடம் உறுதிப்படுத்தி ரசீது கேட்கவும்.",
+    footerPrivacy: "தனியுரிமைக் கொள்கை",
+    footerSafety: "விண்ணப்பதாரர் பாதுகாப்பு",
+    privEyebrow: "உங்கள் தகவல்",
+    privH1: "இணையதள தனியுரிமைக் கொள்கை",
+    privUpdated: "9 டிசம்பர் 2026 அன்று புதுப்பிக்கப்பட்டது. இந்த அறிவிப்பு Nithin Foreign Employment இணையதளத்தையும் அதன் மின்னஞ்சல் வரைவு அம்சத்தையும் உள்ளடக்கியது.",
+    privBrowsingH: "இந்த இணையதளத்தை உலாவுதல்",
+    privBrowsingP: "இணையதளம் அதன் சொந்தக் குறியீட்டில் பகுப்பாய்வு, விளம்பரக் கண்காணிப்பிகள் அல்லது குக்கீகளைப் பயன்படுத்துவதில்லை. தளம் நினைவில் கொள்ள, நீங்கள் தேர்ந்தெடுத்த மொழியை (ஆங்கிலம், தமிழ் அல்லது சிங்களம்) மட்டுமே உங்கள் உலாவியில் சேமிக்கிறது. இது வெளிப்புற எழுத்துருக்கள், வரைபடங்கள் அல்லது சமூக விட்ஜெட்டுகளை உட்பொதிப்பதில்லை.",
+    privPreparingH: "விசாரணையைத் தயாரித்தல்",
+    privPreparingP1: "விருப்பப் படிவம் உங்கள் பெயர், விருப்பமான துறை மற்றும் செய்தியைப் பயன்படுத்தி, நீங்கள் தேர்ந்தெடுத்த மின்னஞ்சல் செயலியில் வரைவைத் தயாரிக்கிறது. இணையதளம் இந்தப் புலங்களைப் படிவ சேவையகத்தில் சமர்ப்பிப்பதோ சேமிப்பதோ இல்லை. வரைவைத் திறப்பது மின்னஞ்சலை அனுப்பாது; அனுப்புவதா என்பதை நீங்கள் தேர்வு செய்கிறீர்கள்.",
+    privPreparingP2: "நீங்கள் மின்னஞ்சல் அனுப்பினால், உங்கள் மின்னஞ்சல் முகவரியும் நீங்கள் சேர்க்கும் எந்தத் தகவலும் உங்கள் மின்னஞ்சல் வழங்குநர் மூலம் நிறுவன அஞ்சல் பெட்டிக்கு வழங்கப்படும். உங்கள் மின்னஞ்சல் வழங்குநர் அந்தத் தகவலை அதன் சொந்த விதிமுறைகள் மற்றும் தனியுரிமை அறிவிப்பின் கீழ் கையாள்கிறது.",
+    privHostingH: "ஹோஸ்டிங் மற்றும் வெளிப்புற சேவைகள்",
+    privHostingP: "GitHub Pages இந்த இணையதளத்தை ஹோஸ்ட் செய்கிறது. GitHub அதன் சேவைகளை வழங்கவும் பாதுகாக்கவும் IP முகவரி போன்ற தொழில்நுட்ப கோரிக்கைத் தகவலைச் செயலாக்கலாம். <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub-இன் தனியுரிமை அறிக்கையைப்</a> பார்க்கவும். SLBFE பட்டியல் மற்றும் காலிப்பணியிட இணையதள இணைப்புகள் உங்களை அவற்றின் சொந்த நடைமுறைகளைக் கொண்ட தனி இணையதளங்களுக்கு அழைத்துச் செல்கின்றன.",
+    privProtectH: "உங்கள் தகவலைப் பாதுகாத்தல்",
+    privProtectP: "ஆரம்ப விசாரணையில் கடவுச்சீட்டு எண்கள், தேசிய அடையாள எண்கள், வங்கி விவரங்கள் அல்லது அடையாள ஆவண நகல்களைச் சேர்க்காதீர்கள். ஆவணக் கோரிக்கைகளை நிறுவனத்திடம் நேரடியாக உறுதிப்படுத்தவும்.",
+    privQuestionsH: "மின்னஞ்சல் தகவல் பற்றிய கேள்விகள்",
+    privQuestionsP: "நிறுவனம் மின்னஞ்சல் விசாரணைகளை எவ்வாறு வைத்திருக்கிறது அல்லது பகிர்கிறது என்பது பற்றிய தகவலுக்கு, அல்லது அணுகல், திருத்தம் அல்லது நீக்கத்தைக் கோர, <a href=\"mailto:nithinforeignemployement@gmail.com\">nithinforeignemployement@gmail.com</a> என்ற முகவரியைத் தொடர்பு கொள்ளவும். இந்த இணையதள அறிவிப்பு பின்னர் ஆட்சேர்ப்பு அல்லது வேலை விண்ணப்பச் செயலாக்கத்தை விவரிக்கவில்லை.",
+    nfEyebrow: "பிழை 404",
+    nfH1: "வேறு திசை.",
+    nfP: "இந்தப் பக்கத்தை எங்களால் கண்டறிய முடியவில்லை. இணைப்பு காலாவதியாகியிருக்கலாம் அல்லது முகவரி தவறாகத் தட்டச்சு செய்யப்பட்டிருக்கலாம்.",
+    nfHome: "முகப்புப் பக்கத்திற்குத் திரும்பவும் →",
+    nfContact: "நிறுவனத்தைத் தொடர்பு கொள்ளவும்",
+    titleIndex: "வீட்டுப் பணிப்பெண் வேலைவாய்ப்புகள் | Nithin Foreign Employment",
+    descIndex: "Nithin Foreign Employment உடன் வெளிநாட்டு வீட்டுப் பணிப்பெண் காலிப்பணியிடங்கள், தகுதி மற்றும் ஆட்சேர்ப்பு வழிகாட்டுதல் பற்றி விசாரிக்கவும்.",
+    titlePrivacy: "இணையதள தனியுரிமைக் கொள்கை | Nithin Foreign Employment",
+    descPrivacy: "இந்த இணையதளம் உலாவலையும் மின்னஞ்சல் விசாரணை வரைவுகளையும் எவ்வாறு கையாள்கிறது.",
+    title404: "பக்கம் கிடைக்கவில்லை | Nithin Foreign Employment",
+    desc404: "Nithin Foreign Employment-க்குத் திரும்பவும்."
+  },
+  si: {
+    skip: "අන්තර්ගතයට යන්න",
+    brandSmall: "විදේශ රැකියා",
+    navSectors: "රැකියා අංශ",
+    navVerify: "බලපත්‍රය තහවුරු කරන්න",
+    navEnquire: "විමසන්න",
+    heroEyebrow: "විදේශ රැකියා · බොරැල්ල, කොළඹ",
+    heroTitle: "ගෘහ සේවිකා<br><em>ඇබෑර්තු</em>",
+    heroIntro: "සුදුසුකම් ලත් ගෘහ සේවිකාවන්ට විදේශයේ රැකියා අවස්ථා. වත්මන් ඇබෑර්තු, සුදුසුකම් සහ අනුමත රැකියා විස්තර පිළිබඳව විමසන්න.",
+    benefit1: "නීත්‍යානුකූල ක්‍රියාවලිය",
+    benefit2: "ආරක්ෂිත සහ විශ්වාසදායක බඳවාගැනීම් පරීක්ෂණ",
+    benefit3: "මඟපෙන්වීම සහ සහාය",
+    benefit4: "අයදුම්පත් සහාය",
+    whatsapp: "WhatsApp හරහා සම්බන්ධ වන්න",
+    verifyCredentials: "ආයතන අක්තපත්‍ර තහවුරු කරන්න",
+    vacancyNote: "WhatsApp හරහා අප හා සම්බන්ධ වන්න හෝ පහත විද්‍යුත් තැපැල් විමසීමක් සකසන්න. ඇබෑර්තු ලබාගත හැකි බව සහ රැකියා කොන්දේසි ආයතනය සමඟ තහවුරු කළ යුතුය.",
+    verifyEyebrow: "ආයතන අක්තපත්‍ර",
+    verifyTitle: "අපගේ බලපත්‍රය තහවුරු කරන්න",
+    verifyText: "නිල SLBFE නාමාවලියේ <strong>Nithin Foreign Employment</strong> හෝ <strong>3409</strong> සොයන්න. වත්මන් බලපත්‍ර තත්ත්වය සඳහා සජීවී ඇතුළත් කිරීම පරීක්ෂා කරන්න.",
+    slbfeBtn: "SLBFE නාමාවලිය විවෘත කරන්න",
+    licenceLabel: "බඳවාගැනීම් බලපත්‍රය",
+    contactLabel: "සම්බන්ධතා අංක",
+    officeLabel: "ආයතන කාර්යාලය",
+    sectorsEyebrow: "වෘත්තීය උනන්දුව",
+    sectorsTitle: "ඔබට ගැලපෙන රැකියා වර්ගය කුමක්ද?",
+    hospTitle: "ආගන්තුක සත්කාරය",
+    hospDesc: "හෝටල් සහ අවන්හල්වල ආගන්තුක සේවා, ගෘහ පාලනය සහ මුළුතැන්ගෙයි සහාය.",
+    householdTitle: "ගෘහ සේවා",
+    householdDesc: "පුද්ගලික නිවෙස්වල පිරිසිදු කිරීම, ආහාර පිසීම සහ දෛනික ගෘහ සහාය.",
+    skilledTitle: "නිපුණ වෙළඳාම්",
+    skilledDesc: "ඉදිකිරීම්, උපකරණ නඩත්තුව සහ අලුත්වැඩියාවේ ප්‍රායෝගික භූමිකා.",
+    prepareEnquiry: "විමසීමක් සකසන්න →",
+    guideEyebrow: "අයදුම්කරු මාර්ගෝපදේශය",
+    guideTitle: "අයදුම් කිරීමට පෙර",
+    q1: "මේවා වත්මන් ඇබෑර්තුද?",
+    a1: "මෙම අංශ ඔබේ උනන්දුව විස්තර කිරීමට උපකාරී වේ. ඔබ විමසන විට වත්මන් ඇබෑර්තු විස්තර සහ සේවායෝජකයාගේ නම අසන්න.",
+    q2: "මගේ විමසීමට මා ඇතුළත් කළ යුත්තේ කුමක්ද?",
+    a2: "ඔබ කැමති භූමිකාව, අදාළ රැකියා පළපුරුද්ද සහ ඔබ සිතන ඕනෑම ගමනාන්තයක් සඳහන් කරන්න. ගමන් බලපත්‍ර අංක සහ අනන්‍යතා ලේඛන ඉවත් කරන්න.",
+    q3: "භූමිකාවක් පිළිබඳව මා ඇසිය යුත්තේ කුමක්ද?",
+    a3: "රැකියා රාජකාරි, වැඩ කරන වේලාවන්, නවාතැන් විධිවිධාන සහ ලිඛිත ගිවිසුම් කොන්දේසි පිළිබඳව අසන්න, එවිට ඔබට දීමනාව සමාලෝචනය කළ හැක.",
+    enquiryEyebrow: "අයදුම්කරු විමසීම",
+    enquiryTitle: "ඔබේ විමසීම සකසන්න",
+    enquiryIntro: "විද්‍යුත් තැපැල් කෙටුම්පතක් විවෘත කර, ඔබේ විමසීම සමාලෝචනය කර, ඔබ සූදානම් වූ විට යවන්න.",
+    noscript: "විමසීමට, ඉහත විද්‍යුත් තැපැල් සබැඳිය භාවිතා කරන්න. කෙටුම්පත් සාදන්නාට JavaScript අවශ්‍ය වේ.",
+    yourName: "ඔබේ නම",
+    preferredSector: "කැමති අංශය",
+    optOther: "වෙනත්",
+    experienceLabel: "පළපුරුද්ද හෝ ප්‍රශ්න",
+    placeholder: "ඔබ උනන්දු වන්නේ කුමන භූමිකාවටද?",
+    formNote: "මෙම පෝරමය ඔබේ උපාංගයේ විද්‍යුත් තැපෑලක් සකසයි. මෙම වෙබ් අඩවියෙන් කිසිවක් ඉදිරිපත් නොකෙරේ. යැවීමට පෙර කෙටුම්පත සමාලෝචනය කරන්න. <a href=\"/privacy.html\">පෞද්ගලිකත්ව ප්‍රතිපත්තිය</a>.",
+    openDraft: "විද්‍යුත් තැපැල් කෙටුම්පත විවෘත කරන්න",
+    statusFallback: "ඔබේ විද්‍යුත් තැපැල් යෙදුම විවෘත නොවුණේ නම්, ඉහත පෙන්වා ඇති විද්‍යුත් තැපැල් ලිපිනය භාවිතා කරන්න.",
+    privacyTitle: "පෞද්ගලිකත්වය සහ අයදුම්කරු ආරක්ෂාව",
+    priv1q: "අප විමසීම් ලබන්නේ කෙසේද",
+    priv1a: "මෙම පිටුවට පෝරම සේවාදායකයක් හෝ විශ්ලේෂණයක් නැත. විමසීම් පෝරමය ඔබේ විද්‍යුත් තැපැල් යෙදුමේ කෙටුම්පතක් විවෘත කරයි. ඔබ එය යවන විට, ඔබට ප්‍රතිචාර දැක්වීම සඳහා ඔබ බෙදා ගැනීමට තෝරා ගන්නා තොරතුරු ආයතනයට ලැබේ. ඔබේ තොරතුරු පිළිබඳ ප්‍රශ්න සඳහා කාර්යාල විද්‍යුත් තැපෑල අමතන්න.",
+    priv2q: "ඔබේ විස්තර ආරක්ෂා කරන්නේ කෙසේද",
+    priv2a: "ගමන් බලපත්‍ර සහ ජාතික හැඳුනුම්පත් අංක සහ ගෙවීම් විස්තර ආරම්භක විමසීම් සහ පොදු අදහස් වලින් ඉවත් කරන්න. ඕනෑම ලේඛන ඉල්ලීමක් කාර්යාලය සමඟ කෙලින්ම තහවුරු කරන්න.",
+    priv3q: "ඇබෑර්තුවක් තහවුරු කරන්නේ කෙසේද",
+    priv3a: "SLBFE අනුමත විස්තර අසා <a href=\"https://applications.slbfe.lk/feb/feo/jsearchnew.asp\">නිල ඇබෑර්තු ද්වාරය</a> හරහා ඒවා පරීක්ෂා කරන්න. ගෙවීම් ඉල්ලීම් කාර්යාලය සමඟ තහවුරු කර රිසිට්පතක් අසන්න.",
+    footerPrivacy: "පෞද්ගලිකත්ව ප්‍රතිපත්තිය",
+    footerSafety: "අයදුම්කරු ආරක්ෂාව",
+    privEyebrow: "ඔබේ තොරතුරු",
+    privH1: "වෙබ් අඩවි පෞද්ගලිකත්ව ප්‍රතිපත්තිය",
+    privUpdated: "2026 දෙසැම්බර් 9 වන දින යාවත්කාලීන කරන ලදී. මෙම දැන්වීම Nithin Foreign Employment වෙබ් අඩවිය සහ එහි විද්‍යුත් තැපැල් කෙටුම්පත් විශේෂාංගය ආවරණය කරයි.",
+    privBrowsingH: "මෙම වෙබ් අඩවිය පිරික්සීම",
+    privBrowsingP: "වෙබ් අඩවිය එහිම කේතයේ විශ්ලේෂණ, දැන්වීම් ලුහුබැඳීම් හෝ කුකී භාවිතා නොකරයි. අඩවිය එය මතක තබා ගැනීම සඳහා ඔබ තෝරාගත් භාෂාව (ඉංග්‍රීසි, දෙමළ හෝ සිංහල) පමණක් ඔබේ බ්‍රවුසරයේ ගබඩා කරයි. එය බාහිර අකුරු, සිතියම් හෝ සමාජ විජට් ඇතුළත් නොකරයි.",
+    privPreparingH: "විමසීමක් සකස් කිරීම",
+    privPreparingP1: "විකල්ප පෝරමය ඔබේ නම, කැමති අංශය සහ පණිවිඩය භාවිතා කර ඔබ තෝරාගත් විද්‍යුත් තැපැල් යෙදුමේ කෙටුම්පතක් සකසයි. වෙබ් අඩවිය මෙම ක්ෂේත්‍ර පෝරම සේවාදායකයකට ඉදිරිපත් කිරීම හෝ ගබඩා කිරීම සිදු නොකරයි. කෙටුම්පතක් විවෘත කිරීමෙන් විද්‍යුත් තැපෑලක් නොයැවේ; යැවීමටද නැද්ද යන්න ඔබ තෝරා ගනී.",
+    privPreparingP2: "ඔබ විද්‍යුත් තැපෑලක් යවන්නේ නම්, ඔබේ විද්‍යුත් තැපැල් ලිපිනය සහ ඔබ ඇතුළත් කරන ඕනෑම තොරතුරක් ඔබේ විද්‍යුත් තැපැල් සැපයුම්කරු හරහා ආයතන තැපැල් පෙට්ටියට ලබා දෙනු ලැබේ. ඔබේ විද්‍යුත් තැපැල් සැපයුම්කරු එම තොරතුරු එහිම නියමයන් සහ පෞද්ගලිකත්ව දැන්වීම යටතේ හසුරුවයි.",
+    privHostingH: "සත්කාරකත්වය සහ බාහිර සේවා",
+    privHostingP: "GitHub Pages මෙම වෙබ් අඩවිය සත්කාරකත්වය දරයි. GitHub එහි සේවාවන් ලබා දීම සහ ආරක්ෂා කිරීම සඳහා IP ලිපිනයක් වැනි තාක්ෂණික ඉල්ලීම් තොරතුරු සකසනු ඇත. <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">GitHub හි පෞද්ගලිකත්ව ප්‍රකාශය</a> බලන්න. SLBFE නාමාවලිය සහ ඇබෑර්තු ද්වාරය වෙත සබැඳි ඔබව ඒවායේම පිළිවෙත් සහිත වෙනම වෙබ් අඩවි වෙත ගෙන යයි.",
+    privProtectH: "ඔබේ තොරතුරු ආරක්ෂා කිරීම",
+    privProtectP: "ආරම්භක විමසීමක ගමන් බලපත්‍ර අංක, ජාතික හැඳුනුම්පත් අංක, බැංකු විස්තර හෝ අනන්‍යතා ලේඛන පිටපත් ඇතුළත් නොකරන්න. ලේඛන ඉල්ලීම් ආයතනය සමඟ කෙලින්ම තහවුරු කරන්න.",
+    privQuestionsH: "විද්‍යුත් තැපැල් කළ තොරතුරු පිළිබඳ ප්‍රශ්න",
+    privQuestionsP: "ආයතනය විද්‍යුත් තැපැල් කළ විමසීම් තබා ගන්නේ හෝ බෙදා ගන්නේ කෙසේද යන්න පිළිබඳ තොරතුරු සඳහා, හෝ ප්‍රවේශය, නිවැරදි කිරීම හෝ මකා දැමීම ඉල්ලා සිටීමට, <a href=\"mailto:nithinforeignemployement@gmail.com\">nithinforeignemployement@gmail.com</a> අමතන්න. මෙම වෙබ් අඩවි දැන්වීම පසුව බඳවාගැනීම් හෝ රැකියා අයදුම්පත් සැකසීම විස්තර නොකරයි.",
+    nfEyebrow: "දෝෂය 404",
+    nfH1: "වෙනත් දිශාවක්.",
+    nfP: "අපට මෙම පිටුව සොයාගත නොහැකි විය. සබැඳිය යල් පැන ගොස් තිබිය හැක හෝ ලිපිනය වැරදි ලෙස ටයිප් කර තිබිය හැක.",
+    nfHome: "මුල් පිටුවට ආපසු →",
+    nfContact: "ආයතනය අමතන්න",
+    titleIndex: "ගෘහ සේවිකා ඇබෑර්තු | Nithin Foreign Employment",
+    descIndex: "Nithin Foreign Employment සමඟ විදේශ ගෘහ සේවිකා ඇබෑර්තු, සුදුසුකම් සහ බඳවාගැනීම් මඟපෙන්වීම පිළිබඳව විමසන්න.",
+    titlePrivacy: "වෙබ් අඩවි පෞද්ගලිකත්ව ප්‍රතිපත්තිය | Nithin Foreign Employment",
+    descPrivacy: "මෙම වෙබ් අඩවිය පිරික්සීම සහ විද්‍යුත් තැපැල් විමසීම් කෙටුම්පත් හසුරුවන ආකාරය.",
+    title404: "පිටුව හමු නොවීය | Nithin Foreign Employment",
+    desc404: "Nithin Foreign Employment වෙත ආපසු යන්න."
+  }
+};
 
-const sector=document.querySelector('#sector');
-document.querySelectorAll('[data-sector]').forEach(link=>link.addEventListener('click',()=>{sector.value=link.dataset.sector}));
-document.querySelector('#draft').addEventListener('submit',event=>{
- event.preventDefault();
- const fields=new FormData(event.currentTarget);
- const contents=['To Nithin Foreign Employment','Candidate enquiry','', 'Name: '+fields.get('candidate'),'Sector: '+fields.get('sector'),'',fields.get('message')].join('\n');
- window.location.href='mailto:nithinforeignemployement@gmail.com?subject='+encodeURIComponent('Candidate enquiry')+'&body='+encodeURIComponent(contents);
- document.querySelector('#status').textContent='If your email app did not open, use the email address shown above.';
+let currentLanguage = "en";
+
+function applyLanguage(lang) {
+  if (!translations[lang]) lang = "en";
+  currentLanguage = lang;
+  const t = translations[lang];
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.getAttribute("data-i18n");
+    if (t[key]) el.textContent = t[key];
+  });
+  document.querySelectorAll("[data-i18n-html]").forEach(el => {
+    const key = el.getAttribute("data-i18n-html");
+    if (t[key]) el.innerHTML = t[key];
+  });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+    const key = el.getAttribute("data-i18n-placeholder");
+    if (t[key]) el.setAttribute("placeholder", t[key]);
+  });
+  document.querySelectorAll(".lang-btn").forEach(btn => {
+    btn.setAttribute("aria-pressed", btn.dataset.lang === lang ? "true" : "false");
+  });
+  const page = document.body.dataset.page || "index";
+  const titleKey = page === "privacy" ? "titlePrivacy" : page === "404" ? "title404" : "titleIndex";
+  const descKey = page === "privacy" ? "descPrivacy" : page === "404" ? "desc404" : "descIndex";
+  if (t[titleKey]) document.title = t[titleKey];
+  const meta = document.querySelector('meta[name="description"]');
+  if (meta && t[descKey]) meta.setAttribute("content", t[descKey]);
+  try { localStorage.setItem("nfe-language", lang); } catch (e) {}
+}
+
+document.querySelectorAll(".lang-btn").forEach(btn => {
+  btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
 });
 
-document.querySelector("#draft fieldset").disabled=false;
+(function initLanguage() {
+  const params = new URLSearchParams(window.location.search);
+  let lang = params.get("lang");
+  if (!lang) {
+    try { lang = localStorage.getItem("nfe-language"); } catch (e) {}
+  }
+  if (!lang) {
+    const nav = (navigator.language || "en").toLowerCase();
+    lang = nav.startsWith("ta") ? "ta" : nav.startsWith("si") ? "si" : "en";
+  }
+  applyLanguage(lang);
+})();
+
+const sector = document.querySelector('#sector');
+if (sector) {
+  document.querySelectorAll('[data-sector]').forEach(link => link.addEventListener('click', () => { sector.value = link.dataset.sector; }));
+}
+const draft = document.querySelector('#draft');
+if (draft) {
+  draft.addEventListener('submit', event => {
+    event.preventDefault();
+    const fields = new FormData(event.currentTarget);
+    const contents = ['To Nithin Foreign Employment', 'Candidate enquiry', '', 'Name: ' + fields.get('candidate'), 'Sector: ' + fields.get('sector'), '', fields.get('message')].join('\n');
+    window.location.href = 'mailto:nithinforeignemployement@gmail.com?subject=' + encodeURIComponent('Candidate enquiry') + '&body=' + encodeURIComponent(contents);
+    document.querySelector('#status').textContent = translations[currentLanguage].statusFallback;
+  });
+  const fieldset = document.querySelector("#draft fieldset");
+  if (fieldset) fieldset.disabled = false;
+}

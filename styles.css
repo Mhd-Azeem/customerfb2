@@ -26,3 +26,10 @@ nav{flex-wrap:wrap}nav a{padding:8px 0}main{scroll-margin-top:20px}section[id]{s
 .hero-art{border-radius:24px;background:white;box-shadow:none;overflow:hidden}.hero-art img{display:block;width:100%;height:auto}.brand-logo{border-radius:0}@media(max-width:720px){.hero-art{display:block;width:min(220px,100%);margin:8px auto 0}}
 
 fieldset{border:0;padding:0;margin:0;min-width:0}
+
+.lang-switcher{display:flex;gap:4px;background:#e9f8f4;border:1px solid #b9e4d9;border-radius:999px;padding:4px}
+.lang-btn{padding:7px 14px;border-radius:999px;background:transparent;color:#143843;font:600 14px system-ui,sans-serif}
+.lang-btn[aria-pressed="true"]{background:#00656b;color:#fff}
+.whatsapp-btn{text-align:center}
+.whatsapp-btn small{display:block;font-size:13px;font-weight:650;opacity:.92;margin-top:2px}
+@media(max-width:720px){.lang-switcher{order:3}.lang-btn{padding:7px 11px}}
