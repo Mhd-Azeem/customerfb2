@@ -74,7 +74,7 @@ const translations = {
     privProtectH: "Protecting your information",
     privProtectP: "Do not include passport numbers, national ID numbers, bank details or identity-document copies in an initial enquiry. Confirm document requests directly with the agency.",
     privQuestionsH: "Questions about emailed information",
-    privQuestionsP: "For information about how the agency keeps or shares emailed enquiries, or to request access, correction or deletion, contact <a href=\"mailto:nithinforeignemployement@gmail.com\">nithinforeignemployement@gmail.com</a>. This website notice does not describe later recruitment or employment application processing.",
+    privQuestionsP: "For information about how the agency keeps or shares emailed enquiries, or to request access, correction or deletion, contact <a href=\"mailto:nithinforeign@gmail.com\">nithinforeign@gmail.com</a>. This website notice does not describe later recruitment or employment application processing.",
     nfEyebrow: "Error 404",
     nfH1: "A different direction.",
     nfP: "We could not find this page. The link may be outdated or the address may have been mistyped.",
@@ -162,7 +162,7 @@ const translations = {
     privProtectH: "உங்கள் தகவலைப் பாதுகாத்தல்",
     privProtectP: "ஆரம்ப விசாரணையில் கடவுச்சீட்டு எண்கள், தேசிய அடையாள எண்கள், வங்கி விவரங்கள் அல்லது அடையாள ஆவண நகல்களைச் சேர்க்காதீர்கள். ஆவணக் கோரிக்கைகளை நிறுவனத்திடம் நேரடியாக உறுதிப்படுத்தவும்.",
     privQuestionsH: "மின்னஞ்சல் தகவல் பற்றிய கேள்விகள்",
-    privQuestionsP: "நிறுவனம் மின்னஞ்சல் விசாரணைகளை எவ்வாறு வைத்திருக்கிறது அல்லது பகிர்கிறது என்பது பற்றிய தகவலுக்கு, அல்லது அணுகல், திருத்தம் அல்லது நீக்கத்தைக் கோர, <a href=\"mailto:nithinforeignemployement@gmail.com\">nithinforeignemployement@gmail.com</a> என்ற முகவரியைத் தொடர்பு கொள்ளவும். இந்த இணையதள அறிவிப்பு பின்னர் ஆட்சேர்ப்பு அல்லது வேலை விண்ணப்பச் செயலாக்கத்தை விவரிக்கவில்லை.",
+    privQuestionsP: "நிறுவனம் மின்னஞ்சல் விசாரணைகளை எவ்வாறு வைத்திருக்கிறது அல்லது பகிர்கிறது என்பது பற்றிய தகவலுக்கு, அல்லது அணுகல், திருத்தம் அல்லது நீக்கத்தைக் கோர, <a href=\"mailto:nithinforeign@gmail.com\">nithinforeign@gmail.com</a> என்ற முகவரியைத் தொடர்பு கொள்ளவும். இந்த இணையதள அறிவிப்பு பின்னர் ஆட்சேர்ப்பு அல்லது வேலை விண்ணப்பச் செயலாக்கத்தை விவரிக்கவில்லை.",
     nfEyebrow: "பிழை 404",
     nfH1: "வேறு திசை.",
     nfP: "இந்தப் பக்கத்தை எங்களால் கண்டறிய முடியவில்லை. இணைப்பு காலாவதியாகியிருக்கலாம் அல்லது முகவரி தவறாகத் தட்டச்சு செய்யப்பட்டிருக்கலாம்.",
@@ -250,7 +250,7 @@ const translations = {
     privProtectH: "ඔබේ තොරතුරු ආරක්ෂා කිරීම",
     privProtectP: "ආරම්භක විමසීමක ගමන් බලපත්‍ර අංක, ජාතික හැඳුනුම්පත් අංක, බැංකු විස්තර හෝ අනන්‍යතා ලේඛන පිටපත් ඇතුළත් නොකරන්න. ලේඛන ඉල්ලීම් ආයතනය සමඟ කෙලින්ම තහවුරු කරන්න.",
     privQuestionsH: "විද්‍යුත් තැපැල් කළ තොරතුරු පිළිබඳ ප්‍රශ්න",
-    privQuestionsP: "ආයතනය විද්‍යුත් තැපැල් කළ විමසීම් තබා ගන්නේ හෝ බෙදා ගන්නේ කෙසේද යන්න පිළිබඳ තොරතුරු සඳහා, හෝ ප්‍රවේශය, නිවැරදි කිරීම හෝ මකා දැමීම ඉල්ලා සිටීමට, <a href=\"mailto:nithinforeignemployement@gmail.com\">nithinforeignemployement@gmail.com</a> අමතන්න. මෙම වෙබ් අඩවි දැන්වීම පසුව බඳවාගැනීම් හෝ රැකියා අයදුම්පත් සැකසීම විස්තර නොකරයි.",
+    privQuestionsP: "ආයතනය විද්‍යුත් තැපැල් කළ විමසීම් තබා ගන්නේ හෝ බෙදා ගන්නේ කෙසේද යන්න පිළිබඳ තොරතුරු සඳහා, හෝ ප්‍රවේශය, නිවැරදි කිරීම හෝ මකා දැමීම ඉල්ලා සිටීමට, <a href=\"mailto:nithinforeign@gmail.com\">nithinforeign@gmail.com</a> අමතන්න. මෙම වෙබ් අඩවි දැන්වීම පසුව බඳවාගැනීම් හෝ රැකියා අයදුම්පත් සැකසීම විස්තර නොකරයි.",
     nfEyebrow: "දෝෂය 404",
     nfH1: "වෙනත් දිශාවක්.",
     nfP: "අපට මෙම පිටුව සොයාගත නොහැකි විය. සබැඳිය යල් පැන ගොස් තිබිය හැක හෝ ලිපිනය වැරදි ලෙස ටයිප් කර තිබිය හැක.",
@@ -329,7 +329,7 @@ if (draft) {
     event.preventDefault();
     const fields = new FormData(event.currentTarget);
     const contents = ['To Nithin Foreign Employment', 'Candidate enquiry', '', 'Name: ' + fields.get('candidate'), 'Sector: ' + fields.get('sector'), '', fields.get('message')].join('\n');
-    window.location.href = 'mailto:nithinforeignemployement@gmail.com?subject=' + encodeURIComponent('Candidate enquiry') + '&body=' + encodeURIComponent(contents);
+    window.location.href = 'mailto:nithinforeign@gmail.com?subject=' + encodeURIComponent('Candidate enquiry') + '&body=' + encodeURIComponent(contents);
     document.querySelector('#status').textContent = translations[currentLanguage].statusFallback;
   });
   const fieldset = document.querySelector("#draft fieldset");
