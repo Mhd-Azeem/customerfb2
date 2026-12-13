@@ -6,14 +6,14 @@ const translations = {
     navVerify: "Verify licence",
     navEnquire: "Enquire",
     heroEyebrow: "Overseas employment · Borella, Colombo",
-    heroTitle: "Licensed Overseas<br>Employment <em>Opportunities</em>",
-    heroIntro: "Overseas hospitality, facility services and household work opportunities through a licensed agency. Enquire about current openings, eligibility and approved job details.",
+    heroTitle: "Overseas Hospitality &amp;<br>Facility <em>Vacancies</em>",
+    heroIntro: "Verified overseas job opportunities across hospitality, facility care, and service sectors. Enquire about current openings, eligibility, and approved job details.",
     benefit1: "Legal Process",
     benefit2: "Safe & Reliable Recruitment Checks",
     benefit3: "Guidance & Support",
     benefit4: "Application Assistance",
     whatsapp: "Contact via WhatsApp",
-    waText: "Hello Nithin Foreign Employment, I saw your website and I would like to enquire about the licensed overseas employment opportunities. Please share the current openings, eligibility details, and how to apply. Thank you.",
+    waText: "Hello Nithin Foreign Employment, I saw your website and I would like to enquire about the overseas hospitality and facility vacancies. Please share the current openings, eligibility details, and how to apply. Thank you.",
     verifyCredentials: "Verify agency credentials",
     vacancyNote: "Contact us via WhatsApp or prepare an email enquiry below. Vacancy availability and employment terms must be confirmed with the agency.",
     verifyEyebrow: "Agency credentials",
@@ -51,6 +51,16 @@ const translations = {
     placeholder: "Which role interests you?",
     formNote: "This form prepares an email on your device. Nothing is submitted by this website. Review the draft before sending. <a href=\"/privacy.html\">Privacy policy</a>.",
     openDraft: "Open email draft",
+    eligTitle: "Quick Eligibility Check",
+    eligGender: "Step 1 – Gender",
+    eligFemale: "Female",
+    eligMale: "Male",
+    eligAge: "Step 2 – Age Group",
+    eligUnder21: "Under 21",
+    elig2139: "21 – 39",
+    elig40: "40 or Above",
+    eligYes: "You meet the sponsor visa eligibility criteria. Tap below to apply on WhatsApp.",
+    eligNo: "Thank you for your interest. Current overseas sponsor visas are strictly limited to female applicants aged 21–39.",
     statusFallback: "If your email app did not open, use the email address shown above.",
     privacyTitle: "Privacy and candidate safety",
     priv1q: "How we receive enquiries",
@@ -80,8 +90,8 @@ const translations = {
     nfP: "We could not find this page. The link may be outdated or the address may have been mistyped.",
     nfHome: "Back to homepage →",
     nfContact: "Contact the agency",
-    titleIndex: "Licensed Overseas Employment Opportunities | Nithin Foreign Employment",
-    descIndex: "Enquire about licensed overseas employment opportunities in hospitality, facility services and household work with Nithin Foreign Employment.",
+    titleIndex: "Overseas Hospitality & Facility Vacancies | Nithin Foreign Employment",
+    descIndex: "Verified overseas job opportunities across hospitality, facility care, and service sectors with Nithin Foreign Employment.",
     titlePrivacy: "Website privacy policy | Nithin Foreign Employment",
     descPrivacy: "How this website handles browsing and email enquiry drafts.",
     title404: "Page not found | Nithin Foreign Employment",
@@ -94,14 +104,14 @@ const translations = {
     navVerify: "உரிமத்தைச் சரிபார்க்கவும்",
     navEnquire: "விசாரிக்கவும்",
     heroEyebrow: "வெளிநாட்டு வேலைவாய்ப்பு · பொரளை, கொழும்பு",
-    heroTitle: "உரிமம் பெற்ற வெளிநாட்டு<br>வேலை <em>வாய்ப்புகள்</em>",
-    heroIntro: "உரிமம் பெற்ற நிறுவனம் மூலம் வெளிநாட்டில் விருந்தோம்பல், வசதி சேவைகள் மற்றும் வீட்டு வேலை வாய்ப்புகள். தற்போதைய காலிப்பணியிடங்கள், தகுதி மற்றும் அங்கீகரிக்கப்பட்ட வேலை விவரங்கள் பற்றி விசாரிக்கவும்.",
+    heroTitle: "வெளிநாட்டு விருந்தோம்பல் &amp;<br>வசதி <em>வேலைவாய்ப்புகள்</em>",
+    heroIntro: "விருந்தோம்பல், வசதி பராமரிப்பு மற்றும் சேவைத் துறைகளில் சரிபார்க்கப்பட்ட வெளிநாட்டு வேலை வாய்ப்புகள். தற்போதைய காலிப்பணியிடங்கள், தகுதி மற்றும் அங்கீகரிக்கப்பட்ட வேலை விவரங்கள் பற்றி விசாரிக்கவும்.",
     benefit1: "சட்டபூர்வமான செயல்முறை",
     benefit2: "பாதுகாப்பான மற்றும் நம்பகமான ஆட்சேர்ப்பு சோதனைகள்",
     benefit3: "வழிகாட்டுதல் மற்றும் ஆதரவு",
     benefit4: "விண்ணப்ப உதவி",
     whatsapp: "WhatsApp மூலம் தொடர்பு கொள்ளவும்",
-    waText: "வணக்கம் Nithin Foreign Employment, உங்கள் இணையதளத்தைப் பார்த்தேன். உரிமம் பெற்ற வெளிநாட்டு வேலை வாய்ப்புகள் பற்றி விசாரிக்க விரும்புகிறேன். தற்போதைய வேலைவாய்ப்புகள், தகுதி விவரங்கள் மற்றும் விண்ணப்பிக்கும் முறையைப் பகிரவும். நன்றி.",
+    waText: "வணக்கம் Nithin Foreign Employment, உங்கள் இணையதளத்தைப் பார்த்தேன். வெளிநாட்டு விருந்தோம்பல் மற்றும் வசதி வேலைவாய்ப்புகள் பற்றி விசாரிக்க விரும்புகிறேன். தற்போதைய வேலைவாய்ப்புகள், தகுதி விவரங்கள் மற்றும் விண்ணப்பிக்கும் முறையைப் பகிரவும். நன்றி.",
     verifyCredentials: "நிறுவன அங்கீகாரத்தைச் சரிபார்க்கவும்",
     vacancyNote: "WhatsApp மூலம் எங்களைத் தொடர்பு கொள்ளவும் அல்லது கீழே மின்னஞ்சல் விசாரணையைத் தயாரிக்கவும். காலிப்பணியிடங்கள் கிடைப்பதும் வேலை நிபந்தனைகளும் நிறுவனத்திடம் உறுதிப்படுத்தப்பட வேண்டும்.",
     verifyEyebrow: "நிறுவன அங்கீகாரம்",
@@ -139,6 +149,16 @@ const translations = {
     placeholder: "எந்தப் பணி உங்களுக்கு ஆர்வமாக உள்ளது?",
     formNote: "இந்தப் படிவம் உங்கள் சாதனத்தில் மின்னஞ்சலைத் தயாரிக்கிறது. இந்த இணையதளத்தால் எதுவும் சமர்ப்பிக்கப்படவில்லை. அனுப்பும் முன் வரைவை மதிப்பாய்வு செய்யவும். <a href=\"/privacy.html\">தனியுரிமைக் கொள்கை</a>.",
     openDraft: "மின்னஞ்சல் வரைவைத் திறக்கவும்",
+    eligTitle: "விரைவு தகுதி சோதனை",
+    eligGender: "படி 1 – பாலினம்",
+    eligFemale: "பெண்",
+    eligMale: "ஆண்",
+    eligAge: "படி 2 – வயது பிரிவு",
+    eligUnder21: "21 வயதுக்குக் கீழ்",
+    elig2139: "21 – 39",
+    elig40: "40 அல்லது அதற்கு மேல்",
+    eligYes: "நீங்கள் ஸ்பான்சர் விசா தகுதி அளவுகோல்களைப் பூர்த்தி செய்கிறீர்கள். WhatsApp இல் விண்ணப்பிக்க கீழே தட்டவும்.",
+    eligNo: "உங்கள் ஆர்வத்திற்கு நன்றி. தற்போதைய வெளிநாட்டு ஸ்பான்சர் விசாக்கள் 21–39 வயதுடைய பெண் விண்ணப்பதாரர்களுக்கு மட்டுமே கண்டிப்பாக வரையறுக்கப்பட்டுள்ளன.",
     statusFallback: "உங்கள் மின்னஞ்சல் செயலி திறக்கவில்லை என்றால், மேலே காட்டப்பட்ட மின்னஞ்சல் முகவரியைப் பயன்படுத்தவும்.",
     privacyTitle: "தனியுரிமை மற்றும் விண்ணப்பதாரர் பாதுகாப்பு",
     priv1q: "விசாரணைகளை நாங்கள் எவ்வாறு பெறுகிறோம்",
@@ -168,8 +188,8 @@ const translations = {
     nfP: "இந்தப் பக்கத்தை எங்களால் கண்டறிய முடியவில்லை. இணைப்பு காலாவதியாகியிருக்கலாம் அல்லது முகவரி தவறாகத் தட்டச்சு செய்யப்பட்டிருக்கலாம்.",
     nfHome: "முகப்புப் பக்கத்திற்குத் திரும்பவும் →",
     nfContact: "நிறுவனத்தைத் தொடர்பு கொள்ளவும்",
-    titleIndex: "உரிமம் பெற்ற வெளிநாட்டு வேலை வாய்ப்புகள் | Nithin Foreign Employment",
-    descIndex: "Nithin Foreign Employment உடன் வெளிநாட்டு வீட்டுப் பணிப்பெண் காலிப்பணியிடங்கள், தகுதி மற்றும் ஆட்சேர்ப்பு வழிகாட்டுதல் பற்றி விசாரிக்கவும்.",
+    titleIndex: "வெளிநாட்டு விருந்தோம்பல் & வசதி வேலைவாய்ப்புகள் | Nithin Foreign Employment",
+    descIndex: "Nithin Foreign Employment உடன் விருந்தோம்பல், வசதி பராமரிப்பு மற்றும் சேவைத் துறைகளில் சரிபார்க்கப்பட்ட வெளிநாட்டு வேலை வாய்ப்புகள் பற்றி விசாரிக்கவும்.",
     titlePrivacy: "இணையதள தனியுரிமைக் கொள்கை | Nithin Foreign Employment",
     descPrivacy: "இந்த இணையதளம் உலாவலையும் மின்னஞ்சல் விசாரணை வரைவுகளையும் எவ்வாறு கையாள்கிறது.",
     title404: "பக்கம் கிடைக்கவில்லை | Nithin Foreign Employment",
@@ -182,14 +202,14 @@ const translations = {
     navVerify: "බලපත්‍රය තහවුරු කරන්න",
     navEnquire: "විමසන්න",
     heroEyebrow: "විදේශ රැකියා · බොරැල්ල, කොළඹ",
-    heroTitle: "බලපත්‍රලාභී විදේශ<br>රැකියා <em>අවස්ථා</em>",
-    heroIntro: "බලපත්‍රලාභී ආයතනයක් හරහා විදේශයේ ආගන්තුක සත්කාර, පහසුකම් සේවා සහ ගෘහ රැකියා අවස්ථා. වත්මන් ඇබෑර්තු, සුදුසුකම් සහ අනුමත රැකියා විස්තර පිළිබඳව විමසන්න.",
+    heroTitle: "විදේශ ආගන්තුක සත්කාර &amp;<br>පහසුකම් <em>ඇබෑර්තු</em>",
+    heroIntro: "ආගන්තුක සත්කාර, පහසුකම් සත්කාර සහ සේවා අංශ හරහා තහවුරු කළ විදේශ රැකියා අවස්ථා. වත්මන් ඇබෑර්තු, සුදුසුකම් සහ අනුමත රැකියා විස්තර පිළිබඳව විමසන්න.",
     benefit1: "නීත්‍යානුකූල ක්‍රියාවලිය",
     benefit2: "ආරක්ෂිත සහ විශ්වාසදායක බඳවාගැනීම් පරීක්ෂණ",
     benefit3: "මඟපෙන්වීම සහ සහාය",
     benefit4: "අයදුම්පත් සහාය",
     whatsapp: "WhatsApp හරහා සම්බන්ධ වන්න",
-    waText: "ආයුබෝවන් Nithin Foreign Employment, මම ඔබේ වෙබ් අඩවිය දුටුවෙමි. බලපත්‍රලාභී විදේශ රැකියා අවස්ථා පිළිබඳ විමසීමට මට අවශ්‍යයි. වත්මන් ඇබෑර්තු, සුදුසුකම් විස්තර සහ අයදුම් කරන ආකාරය බෙදා ගන්න. ස්තූතියි.",
+    waText: "ආයුබෝවන් Nithin Foreign Employment, මම ඔබේ වෙබ් අඩවිය දුටුවෙමි. විදේශ ආගන්තුක සත්කාර සහ පහසුකම් ඇබෑර්තු පිළිබඳ විමසීමට මට අවශ්‍යයි. වත්මන් ඇබෑර්තු, සුදුසුකම් විස්තර සහ අයදුම් කරන ආකාරය බෙදා ගන්න. ස්තූතියි.",
     verifyCredentials: "ආයතන අක්තපත්‍ර තහවුරු කරන්න",
     vacancyNote: "WhatsApp හරහා අප හා සම්බන්ධ වන්න හෝ පහත විද්‍යුත් තැපැල් විමසීමක් සකසන්න. ඇබෑර්තු ලබාගත හැකි බව සහ රැකියා කොන්දේසි ආයතනය සමඟ තහවුරු කළ යුතුය.",
     verifyEyebrow: "ආයතන අක්තපත්‍ර",
@@ -227,6 +247,16 @@ const translations = {
     placeholder: "ඔබ උනන්දු වන්නේ කුමන භූමිකාවටද?",
     formNote: "මෙම පෝරමය ඔබේ උපාංගයේ විද්‍යුත් තැපෑලක් සකසයි. මෙම වෙබ් අඩවියෙන් කිසිවක් ඉදිරිපත් නොකෙරේ. යැවීමට පෙර කෙටුම්පත සමාලෝචනය කරන්න. <a href=\"/privacy.html\">පෞද්ගලිකත්ව ප්‍රතිපත්තිය</a>.",
     openDraft: "විද්‍යුත් තැපැල් කෙටුම්පත විවෘත කරන්න",
+    eligTitle: "ඉක්මන් සුදුසුකම් පරීක්ෂණය",
+    eligGender: "පියවර 1 – ස්ත්‍රී පුරුෂ භාවය",
+    eligFemale: "කාන්තා",
+    eligMale: "පිරිමි",
+    eligAge: "පියවර 2 – වයස් කාණ්ඩය",
+    eligUnder21: "21 ට අඩු",
+    elig2139: "21 – 39",
+    elig40: "40 හෝ ඊට වැඩි",
+    eligYes: "ඔබ අනුග්‍රාහක වීසා සුදුසුකම් නිර්ණායක සපුරාලයි. WhatsApp හරහා අයදුම් කිරීමට පහත තට්ටු කරන්න.",
+    eligNo: "ඔබේ උනන්දුවට ස්තූතියි. වත්මන් විදේශ අනුග්‍රාහක වීසා වයස අවුරුදු 21–39 අතර කාන්තා අයදුම්කරුවන්ට පමණක් දැඩි ලෙස සීමා වී ඇත.",
     statusFallback: "ඔබේ විද්‍යුත් තැපැල් යෙදුම විවෘත නොවුණේ නම්, ඉහත පෙන්වා ඇති විද්‍යුත් තැපැල් ලිපිනය භාවිතා කරන්න.",
     privacyTitle: "පෞද්ගලිකත්වය සහ අයදුම්කරු ආරක්ෂාව",
     priv1q: "අප විමසීම් ලබන්නේ කෙසේද",
@@ -256,8 +286,8 @@ const translations = {
     nfP: "අපට මෙම පිටුව සොයාගත නොහැකි විය. සබැඳිය යල් පැන ගොස් තිබිය හැක හෝ ලිපිනය වැරදි ලෙස ටයිප් කර තිබිය හැක.",
     nfHome: "මුල් පිටුවට ආපසු →",
     nfContact: "ආයතනය අමතන්න",
-    titleIndex: "බලපත්‍රලාභී විදේශ රැකියා අවස්ථා | Nithin Foreign Employment",
-    descIndex: "Nithin Foreign Employment සමඟ විදේශ ගෘහ සේවිකා ඇබෑර්තු, සුදුසුකම් සහ බඳවාගැනීම් මඟපෙන්වීම පිළිබඳව විමසන්න.",
+    titleIndex: "විදේශ ආගන්තුක සත්කාර & පහසුකම් ඇබෑර්තු | Nithin Foreign Employment",
+    descIndex: "Nithin Foreign Employment සමඟ ආගන්තුක සත්කාර, පහසුකම් සත්කාර සහ සේවා අංශවල තහවුරු කළ විදේශ රැකියා අවස්ථා පිළිබඳව විමසන්න.",
     titlePrivacy: "වෙබ් අඩවි පෞද්ගලිකත්ව ප්‍රතිපත්තිය | Nithin Foreign Employment",
     descPrivacy: "මෙම වෙබ් අඩවිය පිරික්සීම සහ විද්‍යුත් තැපැල් විමසීම් කෙටුම්පත් හසුරුවන ආකාරය.",
     title404: "පිටුව හමු නොවීය | Nithin Foreign Employment",
@@ -335,3 +365,43 @@ if (draft) {
   const fieldset = document.querySelector("#draft fieldset");
   if (fieldset) fieldset.disabled = false;
 }
+
+// Quick eligibility gate before revealing WhatsApp buttons
+(function () {
+  const card = document.querySelector('.eligibility-card');
+  const waButtons = document.querySelectorAll('.whatsapp-btn');
+  waButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (typeof fbq === 'function') { fbq('track', 'Contact'); }
+    });
+  });
+  if (!card) return;
+  const result = card.querySelector('.eligibility-result');
+  let gender = null;
+  let age = null;
+  function update() {
+    card.querySelectorAll('[data-elig-gender]').forEach(b =>
+      b.setAttribute('aria-pressed', b.dataset.eligGender === gender ? 'true' : 'false'));
+    card.querySelectorAll('[data-elig-age]').forEach(b =>
+      b.setAttribute('aria-pressed', b.dataset.eligAge === age ? 'true' : 'false'));
+    const t = translations[currentLanguage];
+    if (gender && age) {
+      const ok = gender === 'female' && age === '21-39';
+      waButtons.forEach(btn => { btn.style.display = ok ? '' : 'none'; });
+      result.textContent = ok ? t.eligYes : t.eligNo;
+      result.className = 'eligibility-result ' + (ok ? 'elig-ok' : 'elig-no');
+      result.hidden = false;
+    } else {
+      waButtons.forEach(btn => { btn.style.display = 'none'; });
+      result.hidden = true;
+    }
+  }
+  card.querySelectorAll('[data-elig-gender]').forEach(b =>
+    b.addEventListener('click', () => { gender = b.dataset.eligGender; update(); }));
+  card.querySelectorAll('[data-elig-age]').forEach(b =>
+    b.addEventListener('click', () => { age = b.dataset.eligAge; update(); }));
+  // Re-render result message when language changes
+  document.querySelectorAll('.lang-btn').forEach(btn =>
+    btn.addEventListener('click', () => setTimeout(update, 0)));
+  update();
+})();
