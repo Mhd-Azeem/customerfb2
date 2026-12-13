@@ -6,13 +6,14 @@ const translations = {
     navVerify: "Verify licence",
     navEnquire: "Enquire",
     heroEyebrow: "Overseas employment · Borella, Colombo",
-    heroTitle: "Housemaid<br><em>Vacancies</em>",
-    heroIntro: "Work opportunities for qualified housemaids abroad. Enquire about current openings, eligibility and approved job details.",
+    heroTitle: "Licensed Overseas<br>Employment <em>Opportunities</em>",
+    heroIntro: "Overseas hospitality, facility services and household work opportunities through a licensed agency. Enquire about current openings, eligibility and approved job details.",
     benefit1: "Legal Process",
     benefit2: "Safe & Reliable Recruitment Checks",
     benefit3: "Guidance & Support",
     benefit4: "Application Assistance",
     whatsapp: "Contact via WhatsApp",
+    waText: "Hello Nithin Foreign Employment, I saw your website and I would like to enquire about the licensed overseas employment opportunities. Please share the current openings, eligibility details, and how to apply. Thank you.",
     verifyCredentials: "Verify agency credentials",
     vacancyNote: "Contact us via WhatsApp or prepare an email enquiry below. Vacancy availability and employment terms must be confirmed with the agency.",
     verifyEyebrow: "Agency credentials",
@@ -79,8 +80,8 @@ const translations = {
     nfP: "We could not find this page. The link may be outdated or the address may have been mistyped.",
     nfHome: "Back to homepage →",
     nfContact: "Contact the agency",
-    titleIndex: "Housemaid Vacancies | Nithin Foreign Employment",
-    descIndex: "Enquire about overseas housemaid vacancies, eligibility and recruitment guidance with Nithin Foreign Employment.",
+    titleIndex: "Licensed Overseas Employment Opportunities | Nithin Foreign Employment",
+    descIndex: "Enquire about licensed overseas employment opportunities in hospitality, facility services and household work with Nithin Foreign Employment.",
     titlePrivacy: "Website privacy policy | Nithin Foreign Employment",
     descPrivacy: "How this website handles browsing and email enquiry drafts.",
     title404: "Page not found | Nithin Foreign Employment",
@@ -93,13 +94,14 @@ const translations = {
     navVerify: "உரிமத்தைச் சரிபார்க்கவும்",
     navEnquire: "விசாரிக்கவும்",
     heroEyebrow: "வெளிநாட்டு வேலைவாய்ப்பு · பொரளை, கொழும்பு",
-    heroTitle: "வீட்டுப் பணிப்பெண்<br><em>வேலைவாய்ப்புகள்</em>",
-    heroIntro: "தகுதியுள்ள வீட்டுப் பணிப்பெண்களுக்கு வெளிநாட்டில் வேலை வாய்ப்புகள். தற்போதைய காலிப்பணியிடங்கள், தகுதி மற்றும் அங்கீகரிக்கப்பட்ட வேலை விவரங்கள் பற்றி விசாரிக்கவும்.",
+    heroTitle: "உரிமம் பெற்ற வெளிநாட்டு<br>வேலை <em>வாய்ப்புகள்</em>",
+    heroIntro: "உரிமம் பெற்ற நிறுவனம் மூலம் வெளிநாட்டில் விருந்தோம்பல், வசதி சேவைகள் மற்றும் வீட்டு வேலை வாய்ப்புகள். தற்போதைய காலிப்பணியிடங்கள், தகுதி மற்றும் அங்கீகரிக்கப்பட்ட வேலை விவரங்கள் பற்றி விசாரிக்கவும்.",
     benefit1: "சட்டபூர்வமான செயல்முறை",
     benefit2: "பாதுகாப்பான மற்றும் நம்பகமான ஆட்சேர்ப்பு சோதனைகள்",
     benefit3: "வழிகாட்டுதல் மற்றும் ஆதரவு",
     benefit4: "விண்ணப்ப உதவி",
     whatsapp: "WhatsApp மூலம் தொடர்பு கொள்ளவும்",
+    waText: "வணக்கம் Nithin Foreign Employment, உங்கள் இணையதளத்தைப் பார்த்தேன். உரிமம் பெற்ற வெளிநாட்டு வேலை வாய்ப்புகள் பற்றி விசாரிக்க விரும்புகிறேன். தற்போதைய வேலைவாய்ப்புகள், தகுதி விவரங்கள் மற்றும் விண்ணப்பிக்கும் முறையைப் பகிரவும். நன்றி.",
     verifyCredentials: "நிறுவன அங்கீகாரத்தைச் சரிபார்க்கவும்",
     vacancyNote: "WhatsApp மூலம் எங்களைத் தொடர்பு கொள்ளவும் அல்லது கீழே மின்னஞ்சல் விசாரணையைத் தயாரிக்கவும். காலிப்பணியிடங்கள் கிடைப்பதும் வேலை நிபந்தனைகளும் நிறுவனத்திடம் உறுதிப்படுத்தப்பட வேண்டும்.",
     verifyEyebrow: "நிறுவன அங்கீகாரம்",
@@ -166,7 +168,7 @@ const translations = {
     nfP: "இந்தப் பக்கத்தை எங்களால் கண்டறிய முடியவில்லை. இணைப்பு காலாவதியாகியிருக்கலாம் அல்லது முகவரி தவறாகத் தட்டச்சு செய்யப்பட்டிருக்கலாம்.",
     nfHome: "முகப்புப் பக்கத்திற்குத் திரும்பவும் →",
     nfContact: "நிறுவனத்தைத் தொடர்பு கொள்ளவும்",
-    titleIndex: "வீட்டுப் பணிப்பெண் வேலைவாய்ப்புகள் | Nithin Foreign Employment",
+    titleIndex: "உரிமம் பெற்ற வெளிநாட்டு வேலை வாய்ப்புகள் | Nithin Foreign Employment",
     descIndex: "Nithin Foreign Employment உடன் வெளிநாட்டு வீட்டுப் பணிப்பெண் காலிப்பணியிடங்கள், தகுதி மற்றும் ஆட்சேர்ப்பு வழிகாட்டுதல் பற்றி விசாரிக்கவும்.",
     titlePrivacy: "இணையதள தனியுரிமைக் கொள்கை | Nithin Foreign Employment",
     descPrivacy: "இந்த இணையதளம் உலாவலையும் மின்னஞ்சல் விசாரணை வரைவுகளையும் எவ்வாறு கையாள்கிறது.",
@@ -180,13 +182,14 @@ const translations = {
     navVerify: "බලපත්‍රය තහවුරු කරන්න",
     navEnquire: "විමසන්න",
     heroEyebrow: "විදේශ රැකියා · බොරැල්ල, කොළඹ",
-    heroTitle: "ගෘහ සේවිකා<br><em>ඇබෑර්තු</em>",
-    heroIntro: "සුදුසුකම් ලත් ගෘහ සේවිකාවන්ට විදේශයේ රැකියා අවස්ථා. වත්මන් ඇබෑර්තු, සුදුසුකම් සහ අනුමත රැකියා විස්තර පිළිබඳව විමසන්න.",
+    heroTitle: "බලපත්‍රලාභී විදේශ<br>රැකියා <em>අවස්ථා</em>",
+    heroIntro: "බලපත්‍රලාභී ආයතනයක් හරහා විදේශයේ ආගන්තුක සත්කාර, පහසුකම් සේවා සහ ගෘහ රැකියා අවස්ථා. වත්මන් ඇබෑර්තු, සුදුසුකම් සහ අනුමත රැකියා විස්තර පිළිබඳව විමසන්න.",
     benefit1: "නීත්‍යානුකූල ක්‍රියාවලිය",
     benefit2: "ආරක්ෂිත සහ විශ්වාසදායක බඳවාගැනීම් පරීක්ෂණ",
     benefit3: "මඟපෙන්වීම සහ සහාය",
     benefit4: "අයදුම්පත් සහාය",
     whatsapp: "WhatsApp හරහා සම්බන්ධ වන්න",
+    waText: "ආයුබෝවන් Nithin Foreign Employment, මම ඔබේ වෙබ් අඩවිය දුටුවෙමි. බලපත්‍රලාභී විදේශ රැකියා අවස්ථා පිළිබඳ විමසීමට මට අවශ්‍යයි. වත්මන් ඇබෑර්තු, සුදුසුකම් විස්තර සහ අයදුම් කරන ආකාරය බෙදා ගන්න. ස්තූතියි.",
     verifyCredentials: "ආයතන අක්තපත්‍ර තහවුරු කරන්න",
     vacancyNote: "WhatsApp හරහා අප හා සම්බන්ධ වන්න හෝ පහත විද්‍යුත් තැපැල් විමසීමක් සකසන්න. ඇබෑර්තු ලබාගත හැකි බව සහ රැකියා කොන්දේසි ආයතනය සමඟ තහවුරු කළ යුතුය.",
     verifyEyebrow: "ආයතන අක්තපත්‍ර",
@@ -253,7 +256,7 @@ const translations = {
     nfP: "අපට මෙම පිටුව සොයාගත නොහැකි විය. සබැඳිය යල් පැන ගොස් තිබිය හැක හෝ ලිපිනය වැරදි ලෙස ටයිප් කර තිබිය හැක.",
     nfHome: "මුල් පිටුවට ආපසු →",
     nfContact: "ආයතනය අමතන්න",
-    titleIndex: "ගෘහ සේවිකා ඇබෑර්තු | Nithin Foreign Employment",
+    titleIndex: "බලපත්‍රලාභී විදේශ රැකියා අවස්ථා | Nithin Foreign Employment",
     descIndex: "Nithin Foreign Employment සමඟ විදේශ ගෘහ සේවිකා ඇබෑර්තු, සුදුසුකම් සහ බඳවාගැනීම් මඟපෙන්වීම පිළිබඳව විමසන්න.",
     titlePrivacy: "වෙබ් අඩවි පෞද්ගලිකත්ව ප්‍රතිපත්තිය | Nithin Foreign Employment",
     descPrivacy: "මෙම වෙබ් අඩවිය පිරික්සීම සහ විද්‍යුත් තැපැල් විමසීම් කෙටුම්පත් හසුරුවන ආකාරය.",
@@ -290,6 +293,12 @@ function applyLanguage(lang) {
   if (t[titleKey]) document.title = t[titleKey];
   const meta = document.querySelector('meta[name="description"]');
   if (meta && t[descKey]) meta.setAttribute("content", t[descKey]);
+  if (t.waText) {
+    document.querySelectorAll('a[href*="wa.me/"]').forEach(a => {
+      const base = a.href.split("?")[0];
+      a.href = base + "?text=" + encodeURIComponent(t.waText);
+    });
+  }
   try { localStorage.setItem("nfe-language", lang); } catch (e) {}
 }
 
